@@ -48,7 +48,7 @@ h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400
   backdrop-filter: blur(12px);
   box-shadow: var(--shadow-sm);
 }
-#navbar.scrolled .nav-logo { color: var(--blue-deep); }
+#navbar.scrolled .nav-logo img { filter: none; }
 #navbar.scrolled .nav-links a { color: var(--gray-600); }
 #navbar.scrolled .nav-links a:hover { color: var(--blue-deep); }
 #navbar.scrolled .btn-nav { color: var(--white) !important; }
@@ -61,6 +61,11 @@ h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400
 .nav-logo {
   font-family: 'Cormorant Garamond', serif; font-size: 1.5rem;
   font-weight: 500; color: var(--white); letter-spacing: 0.05em;
+  transition: var(--transition);
+}
+.nav-logo img {
+  display: block; height: 48px; width: auto;
+  filter: brightness(0) invert(1);
   transition: var(--transition);
 }
 .nav-links { display: flex; align-items: center; gap: 2rem; }
@@ -399,6 +404,7 @@ a.contact-value:hover { color: var(--blue-mid); }
 @media (max-width: 900px) {
   .nav-links { display: none; }
   .burger { display: flex; }
+  .nav-logo img { height: 40px; }
   .strip-grid { grid-template-columns: repeat(2, 1fr); }
   .strip-item:nth-child(odd) { border-right: 1px solid rgba(255,255,255,0.1); }
   .strip-item { border-bottom: 1px solid rgba(255,255,255,0.07); }
