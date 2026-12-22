@@ -62,7 +62,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const CLIENT_CODES = {
     DEMO: 'clients/demo/',
-    LAURA: 'clients/pavillon_alpn_leman'
+    LAURA: 'clients/pavillon_alpn_leman/',
+    SYNCHRO: 'clients/synchro/'
   };
 
   const demoForm = document.getElementById('demoForm');
